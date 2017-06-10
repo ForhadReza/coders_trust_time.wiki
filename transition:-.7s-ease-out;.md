@@ -1,0 +1,1 @@
+transition: .7s ease-out;
